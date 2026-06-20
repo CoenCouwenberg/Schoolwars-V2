@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Schoolyard Wars</title>
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body>
+    <canvas id="gameCanvas" aria-label="Schoolyard Wars battlefield"></canvas>
+
+    <div id="hud" class="hud hidden">
+      <div id="teamPanels" class="team-panels"></div>
+      <div class="player-tools">
+        <div class="coins-row">
+          <span>Coins</span>
+          <strong id="coinsValue">0</strong>
+        </div>
+        <button id="speedUpgrade" type="button">Speed +</button>
+        <button id="attackUpgrade" type="button">Strength +</button>
+        <div id="viewMode" class="view-mode">F: Focus</div>
+      </div>
+    </div>
+
+    <div id="toast" class="toast hidden"></div>
+
+    <section id="startScreen" class="screen">
+      <div class="screen-content">
+        <p class="kicker">Local single-player prototype</p>
+        <h1>Schoolyard Wars</h1>
+        <p>
+          Control the blue team, capture the plus tiles, and beat three normal AI teams.
+        </p>
+        <button id="startButton" type="button">Start Match</button>
+      </div>
+    </section>
+
+    <section id="endScreen" class="screen hidden">
+      <div class="screen-content">
+        <p class="kicker" id="endKicker">Match over</p>
+        <h1 id="endTitle">Victory</h1>
+        <p id="endText"></p>
+        <button id="restartButton" type="button">Play Again</button>
+      </div>
+    </section>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
